@@ -1,0 +1,28 @@
+{{ define "main" }}
+<div class="gallery" id="gallery">
+  <header class="gallery-heading">
+    <a href="{{ "" | relURL }}#art" aria-label="Back to About" title="Back to About">←</a>
+    <h1>{{ .Title }}</h1>
+  </header>
+  {{ range .Params.rows }}
+  <div class="gallery-row">
+    {{ range . }}
+    {{ $original := resources.Get .file }}
+    {{ $small := $original.Resize "600x q85" }}
+    {{ $large := $original.Resize "1200x q87" }}
+    <figure style="flex-grow: {{ div (float $original.Width) $original.Height }}">
+      <a href="{{ printf "images/%s" .file | relURL }}" aria-label="Open {{ .title }} at full size">
+        <img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} 600w, {{ $large.RelPermalink }} 1200w"
+             sizes="(max-width: 680px) 100vw, (max-width: 1100px) 50vw, 540px"
+             width="{{ $original.Width }}" height="{{ $original.Height }}" alt="{{ .alt }}">
+      </a>
+      <figcaption>
+        <span>{{ .title }}</span>
+        <time datetime="{{ .when }}">{{ if eq (len .when) 7 }}{{ dateFormat "Jan 2006" (printf "%s-01" .when) }}{{ else }}{{ .when }}{{ end }}</time>
+      </figcaption>
+    </figure>
+    {{ end }}
+  </div>
+  {{ end }}
+</div>
+{{ end }}

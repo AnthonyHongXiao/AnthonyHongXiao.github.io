@@ -1,7 +1,8 @@
 # Academic homepage
 
 - Publications and selected projects: `data/research.toml`. Images and titles link to papers or project pages.
-- Earlier homepage, including talks and gallery: `/research-archive/`.
+- Artwork and photography: `content/gallery.md` → `/gallery/`. The former archive URL redirects here for old gallery bookmarks.
+- Talk and workshop links: `content/talks.md` → `/talks/`.
 - The CV is built from `cv/Anthony_Hong_CV.tex` and served at `/pdfs/Resume_AnthonyHong.pdf`.
 - The ICLR 2027 [acceptance decision](https://openreview.net/forum?id=svzf40s02V&noteId=rTRngQ9PsB) and the [NeurIPS 2026 PhysWorldAI Workshop poster](https://openreview.net/forum?id=0YMg3VT7hc) are listed separately. Each thumbnail shows Figure 1 of the corresponding paper.
 

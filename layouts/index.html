@@ -28,7 +28,7 @@
   <div class="research-grid">{{ range .Site.Data.research.publications }}{{ partial "research-card.html" . }}{{ end }}</div>
 </section>
 <section aria-labelledby="projects-heading">
-  <div class="section-heading"><h2 id="projects-heading">Selected projects</h2><a class="section-note" href="{{ "research-archive/" | relURL }}">Details &amp; earlier work ↗</a></div>
+  <div class="section-heading"><h2 id="projects-heading">Selected projects</h2><a class="section-note" href="{{ "talks/" | relURL }}">Talks &amp; workshops →</a></div>
   <div class="research-grid">{{ range .Site.Data.research.projects }}{{ partial "research-card.html" . }}{{ end }}</div>
 </section>
 <section class="collections" aria-label="Notes and art" id="collections">
@@ -43,7 +43,7 @@
   {{ end }}
   {{ $work := resources.Get "portfolio/Half-Stereo_Collage_Village_Re-assemblage.jpg" }}
   {{ $preview := $work.Resize "540x q85" }}
-  <a class="art-card" id="art" href="{{ "research-archive/" | relURL }}#gallery">
+  <a class="art-card" id="art" href="{{ "gallery/" | relURL }}">
     <div>
       <h2>Art</h2>
       <p><cite>Village</cite><br>Collage, 2020</p>

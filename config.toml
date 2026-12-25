@@ -55,7 +55,11 @@ ignoreErrors = ["error-disable-taxonomy"]
 [markup.goldmark.renderer]
   unsafe= true
 
-# Reuse the gallery original for a lightweight homepage preview.
+# Generate previews from the original artwork and photos.
 [[module.mounts]]
   source = "static/images/portfolio"
   target = "assets/portfolio"
+
+[[module.mounts]]
+  source = "static/images/photos"
+  target = "assets/photos"

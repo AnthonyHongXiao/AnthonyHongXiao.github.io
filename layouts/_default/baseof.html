@@ -24,15 +24,19 @@
 </head>
 
 <body>
+  {{ if ne .Layout "gallery" }}
   <header>
     {{- partial "header.html" . -}}
   </header>
+  {{ end }}
   <main>
     {{- block "main" . }}{{- end }}
   </main>
+  {{ if ne .Layout "gallery" }}
   <footer>
     {{- partial "footer.html" . -}}
   </footer>
+  {{ end }}
 
   <!-- A partial to be overwritten by the user.
   Simply place a custom_body.html into
