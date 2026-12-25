@@ -43,10 +43,38 @@ h2 { font-size: 21px; font-weight: 600; letter-spacing: -.025em; margin: 0 0 20p
 .card-authors { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
 .card-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 9px; }
 .card-links a { font-size: 12px; text-decoration: none; }
-.beyond-research { display: grid; grid-template-columns: 1fr 84px; gap: 36px; border-top: 1px solid var(--line); padding-top: 28px; align-items: center; }
+.collections { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 6px; }
+.collections h2 { margin: 0; font-size: 19px; }
+.notes-card, .art-card { min-width: 0; padding: 22px 26px; }
+.notes-card { align-self: center; }
+.collection-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.collection-heading h2 a, .art-card { text-decoration: none; color: var(--ink); }
+.collection-link { font-size: 13px; color: var(--blue); text-decoration: none; }
+.notes-card ul, .notes-index ul { list-style: none; padding: 0; margin: 0; }
+.notes-card li + li, .notes-index li + li { border-top: 1px solid var(--line); }
+.notes-card li a, .notes-index li a { display: flex; align-items: center; justify-content: space-between; gap: 16px; line-height: 1.4; font-size: 14px; text-decoration: none; padding: 9px 0; }
+.notes-card li a::after, .notes-index li a::after { content: "↗"; color: var(--muted); font-size: 13px; }
+.notes-card li a[href$=".pdf"]::after, .notes-index li a[href$=".pdf"]::after { content: "PDF"; font-size: 10px; letter-spacing: .08em; }
+.art-card { display: grid; grid-template-columns: minmax(max-content,1fr) minmax(0,1.65fr); gap: 16px; align-items: center; border-left: 1px solid var(--line); }
+.art-card p { font-size: 13px; line-height: 1.5; color: var(--muted); margin: 16px 0; }
+.art-card cite { color: var(--ink); font: italic 18px/1.5 Georgia, serif; }
+.art-card img { width: 100%; height: auto; border-radius: 3px; }
+.art-card:hover { text-decoration: none; background: #fafbfc; }
+.art-card:hover .collection-link, .notes-card a:hover, .notes-index li a:hover { text-decoration: underline; }
+.notes-index { max-width: 720px; margin: 44px auto; }
+.notes-index h2 { font-size: 18px; margin: 32px 0 8px; }
+.notes-index li a { font-size: 16px; padding: 12px 0; }
+.notes-index p { font-size: 14px; }
+@media (max-width: 800px) {
+  .collections { grid-template-columns: minmax(0,1fr); }
+  .notes-card, .art-card { padding: 20px; }
+  .art-card { border-left: none; border-top: 1px solid var(--line); }
+  .art-card img { max-width: 270px; justify-self: end; }
+  .notes-card li a { padding: 12px 0; }
+}
+.beyond-research { display: grid; grid-template-columns: 1fr 84px; gap: 36px; align-items: center; }
 .beyond-research h2 { font-size: 18px; margin-bottom: 10px; }
 .beyond-research p { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
-.beyond-research a { font-size: 13px; }
 .beyond-research img { width: 84px; height: 84px; object-fit: cover; object-position: left center; border-radius: 50%; }
 footer { border-top: 1px solid var(--line); padding: 22px 0 32px; color: var(--muted); text-align: left; font-size: 11px; }
 @media (max-width: 800px) { .research-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .profile { gap: 28px; grid-template-columns: minmax(0,1fr) 140px; } .portrait { width: 140px; height: 175px; } nav { gap: 14px; } }
