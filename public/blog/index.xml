@@ -101,13 +101,6 @@
       <description>&amp;ldquo;Manifold Garden&amp;rdquo; is really a marvel of puzzle game design, inviting players into an ethereal world where gravity is a toy and infinity a canvas. I played it during my freshman year and want to introduce you to this feast for the eyes.&#xA;Developed by William Chyr, this game stands as a monument to the beauty of architectural impossibilities (Hilbert&amp;rsquo;s Hotel; see the end of this blog) and geometry (mostly Euclidena but also has a rubber-sheet flavour).</description>
     </item>
     <item>
-      <title>Covering Spaces of Wedge of Two Circles</title>
-      <link>https://AnthonyHongXiao.github.io/covering-spaces-of-wedge-of-two-circles/</link>
-      <pubDate>Tue, 13 Feb 2024 08:38:28 -0600</pubDate>
-      <guid>https://AnthonyHongXiao.github.io/covering-spaces-of-wedge-of-two-circles/</guid>
-      <description>We start with some theorems from Hatcher&amp;rsquo;s algebraic topology and will give a solution of the following exercise by enumeration.&#xA;Find all the connected 2-sheeted and 3-sheeted covering spaces of $S^1 \vee S^1$​, up to isomorphism of covering spaces without basepoints. Review of Hatcher Proposition 1.32. The number of sheets of a covering space $p:(\widetilde{X}, \widetilde{x_0}) \to (X, x_0)$ with $X$ and $\widetilde{X}$ path-connected equals the index of $p_*\left(\pi_1\left(\widetilde{X}, \widetilde{x_0}\right)\right)$ in $\pi_1\left(X, x_0\right)$.</description>
-    </item>
-    <item>
       <title>Brahms and Strauss</title>
       <link>https://AnthonyHongXiao.github.io/brahms-and-strauss/</link>
       <pubDate>Mon, 05 Feb 2024 22:24:27 -0600</pubDate>

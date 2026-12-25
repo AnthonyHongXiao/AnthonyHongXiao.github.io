@@ -1,11 +1,12 @@
 +++
 title = "High-Dimensional Probability and Statistics"
 date = "2024-01-14T12:01:56+08:00"
+aliases = ["/reading/high_dim_prob_and_satistics/"]
 tags = ["probability"]
 
 +++
 
-This file is the first of the two for the notes and exercises in the book Roman Vershynin's [High-Dimensional Probability](/pdfs/HDP-book.pdf), one of the references used in Prof Lunde's Math5440. The other references are Ramon van Handel's [Probability in High Dimension](\pdfs\PHD-book.pdf) and Martin J.Wainwright's [High-Dimensional Statistics](/pdfs/HDS-book.pdf). The file contains chapter 0,1,2,3,4, which cover some of the basic notions. We will use two other reading files for further topics, one for concentration of Lipschitz functions (chapter 5) and one for Random and Empirical Processes (chapter 7 and 8).
+This file is the first of the two for the notes and exercises in the book Roman Vershynin's [High-Dimensional Probability](/pdfs/HDP-book.pdf), one of the references used in Prof Lunde's Math5440. The other references are Ramon van Handel's [Probability in High Dimension](/pdfs/PHD-book.pdf) and Martin J.Wainwright's [High-Dimensional Statistics](/pdfs/HDS-book.pdf). The file contains chapter 0,1,2,3,4, which cover some of the basic notions. We will use two other reading files for further topics, one for concentration of Lipschitz functions (chapter 5) and one for Random and Empirical Processes (chapter 7 and 8).
 
 Errata and update of HDP: [errata](/pdfs/Vershynin-Errata-2020.pdf), [update](/pdfs/Vershynin-Updates-2020.pdf).
 
@@ -1252,7 +1253,7 @@ $$
 P\left(\left|T\left(X\_1, \ldots, X\_n\right)-\mathbb{E}\left[T\left(X\_1, \ldots, X\_n\right)\right]\right| \geq t\right) \leq 2 \exp \left(-2 n t^2\right)
 $$
 
-Of course, one question that remains is what is $\mathbb{E}\left[T\left(X\_1, \ldots, X\_n\right)\right]$ ? Does it go to zero when $F=G$ (i.e. the CDF of $X\_i$ is equal to $G$ )? How about when $F \neq G$ ? We will study this in another [reading file](https://anthonyhongxiao.github.io/reading/Concentration\_of\_Lipschitz\_Functions/).
+Of course, one question that remains is what is $\mathbb{E}\left[T\left(X\_1, \ldots, X\_n\right)\right]$ ? Does it go to zero when $F=G$ (i.e. the CDF of $X\_i$ is equal to $G$ )? How about when $F \neq G$ ? We will study this in another [reading file]({{< relref "/blog/Concentration_of_Lipschitz_Functions.md" >}}).
 
 # 3. Random Vectors in High Dimensions
 

@@ -1,13 +1,14 @@
 +++
 title = "Concentration of Lipschitz Functions"
 date = "2024-04-08T00:47:01-05:00"
+aliases = ["/reading/concentration_of_lipschitz_functions/"]
 tags = ["probability"]
 
 +++
 
 The content comes from Lecture 7 of Prof. Lunde's  Math5440 and Chapter 5 of [High-Dimensional Probability](/pdfs/HDP-book.pdf).
 
-In [first note on HDP](https://anthonyhongxiao.github.io/reading/high_dim_prob_and_satistics/), we introduced the bounded difference inequality, which is a result that can be applied to a wide range of problems. The bounded difference property may be thought of as a type of smoothness condition. Recall that a function $f: \mathbb{R}^d \mapsto \mathbb{R}$ is $L$-Lipschitz if the following holds for all $x, y \in \mathbb{R}^d$ , $|f(x)-f(y)| \leq L\Vert x-y\Vert $. Typically, $\Vert \cdot\Vert $​ is the Euclidean norm, but one can show that the bounded difference property is a Lipschitz condition with respect to a non-standard norm (See Appendix for details).
+In [first note on HDP]({{< relref "/blog/high_dim_prob_and_satistics.md" >}}), we introduced the bounded difference inequality, which is a result that can be applied to a wide range of problems. The bounded difference property may be thought of as a type of smoothness condition. Recall that a function $f: \mathbb{R}^d \mapsto \mathbb{R}$ is $L$-Lipschitz if the following holds for all $x, y \in \mathbb{R}^d$ , $|f(x)-f(y)| \leq L\Vert x-y\Vert $. Typically, $\Vert \cdot\Vert $​ is the Euclidean norm, but one can show that the bounded difference property is a Lipschitz condition with respect to a non-standard norm (See Appendix for details).
 
 **Definition** (Lipschitz functions). Let $\left(X, d\_X\right)$ and $\left(Y, d\_Y\right)$ be metric spaces. A function $f: X \rightarrow Y$ is called Lipschitz if there exists $L \in \mathbb{R}$ such that
 $$

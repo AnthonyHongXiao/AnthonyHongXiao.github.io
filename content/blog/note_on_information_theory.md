@@ -1,6 +1,7 @@
 +++
 title = "Note on Information Theory"
 date = "2024-02-14T12:30:54-06:00"
+aliases = ["/reading/note_on_information_theory/"]
 tags = ["Information theory"]
 +++
 

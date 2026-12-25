@@ -1,5 +1,6 @@
 ---
 title: "Research archive & gallery"
+aliases: ["/reading/symplectic_geometry/"]
 description: "Earlier research projects, talks, and artwork by Xiao (Anthony) Hong."
 ---
 

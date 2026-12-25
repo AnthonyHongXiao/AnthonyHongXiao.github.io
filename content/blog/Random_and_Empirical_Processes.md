@@ -1,6 +1,7 @@
 +++
 title = "Processes, Wasserstein distance, and VC Dimension"
 date = "2024-04-08T12:19:42-05:00"
+aliases = ["/reading/random_and_empirical_processes/"]
 tags = ["probability"]
 +++
 
@@ -80,7 +81,7 @@ Let us then ask an important specific question. How can we evaluate the overall 
 $$
 \mathbb{E} \sup \_{t \in T} X\_t
 $$
-in terms of the geometry of $(T, d)$ ? We will give Sudakov and Dudley's bounds. We first recall some notions from our [first note on HDP](https://anthonyhongxiao.github.io/reading/high\_dim\_prob\_and\_satistics/). For $\varepsilon>0$, the **covering number**
+in terms of the geometry of $(T, d)$ ? We will give Sudakov and Dudley's bounds. We first recall some notions from our [first note on HDP]({{< relref "/blog/high_dim_prob_and_satistics.md" >}}). For $\varepsilon>0$, the **covering number**
 
 $$
 \mathcal{N}(T, d, \varepsilon)
@@ -120,7 +121,7 @@ $$
 \mathbb{E} \sup \_{t \in T}\langle g, t\rangle \geq c \varepsilon \sqrt{\log \mathcal{N}(T, \varepsilon)} .
 $$
 
-Here $\mathcal{N}(T, \varepsilon)$ is the covering number of $T$ by Euclidean balls - the smallest number of Euclidean balls with radii $\varepsilon$ and centers in $T$ that cover $T$, just like in our [first note on HDP](https://anthonyhongxiao.github.io/reading/high\_dim\_prob\_and\_satistics/).
+Here $\mathcal{N}(T, \varepsilon)$ is the covering number of $T$ by Euclidean balls - the smallest number of Euclidean balls with radii $\varepsilon$ and centers in $T$ that cover $T$, just like in our [first note on HDP]({{< relref "/blog/high_dim_prob_and_satistics.md" >}}).
 **Corollary 7.4.4** (Covering numbers of polytopes). Let $P$ be a polytope in $\mathbb{R}^n$ with $N$ vertices and whose diameter is bounded by 1 . Then, for every $\varepsilon>0$ we have
 $$
 \mathcal{N}(P, \varepsilon) \leq N^{C / \varepsilon^2} .

@@ -2,5 +2,4 @@
 <a href="{{ "" | relURL }}#publications">Research</a>
 <a href="{{ "pdfs/Resume_AnthonyHong.pdf" | relURL }}">CV</a>
 {{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
-{{ with .Site.GetPage "/blog" }}<a href="{{ "blog" | relURL }}">Blog</a>{{ end }}
-{{ with .Site.GetPage "/reading" }}<a href="{{ "reading" | relURL }}">Reading</a>{{ end }}
+{{ with .Site.GetPage "/blog" }}<a href="{{ .RelPermalink }}">Blog</a>{{ end }}

@@ -1,6 +1,7 @@
 +++
 title = "Hausdorff Measure, Dimension, and Analytic Capacity"
 date = "2024-03-12T15:33:28-05:00"
+aliases = ["/reading/analytic_capacity/"]
 tags = []
 +++
 

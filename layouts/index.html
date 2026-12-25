@@ -31,8 +31,29 @@
   <div class="section-heading"><h2 id="projects-heading">Selected projects</h2><a class="section-note" href="{{ "research-archive/" | relURL }}">Details &amp; earlier work ↗</a></div>
   <div class="research-grid">{{ range .Site.Data.research.projects }}{{ partial "research-card.html" . }}{{ end }}</div>
 </section>
+<section class="collections" aria-label="Notes and art" id="collections">
+  {{ with .Site.GetPage "/notes" }}
+  <div class="notes-card" id="notes">
+    <div class="collection-heading">
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <a class="collection-link" href="{{ .RelPermalink }}">All notes →</a>
+    </div>
+    {{ .Summary }}
+  </div>
+  {{ end }}
+  {{ $work := resources.Get "portfolio/Half-Stereo_Collage_Village_Re-assemblage.jpg" }}
+  {{ $preview := $work.Resize "540x q85" }}
+  <a class="art-card" id="art" href="{{ "research-archive/" | relURL }}#gallery">
+    <div>
+      <h2>Art</h2>
+      <p><cite>Village</cite><br>Collage, 2020</p>
+      <span class="collection-link">View gallery →</span>
+    </div>
+    <img src="{{ $preview.RelPermalink }}" width="{{ $preview.Width }}" height="{{ $preview.Height }}" loading="lazy" alt="Black and white architectural collage of interlocking village plans">
+  </a>
+</section>
 <section class="beyond-research" aria-labelledby="beyond-heading">
-  <div><h2 id="beyond-heading">Beyond research</h2><p>I enjoy architecture and art, social theory, classical music, traveling, and spending time with my cat, Qiu-qiu.</p><a href="{{ "research-archive/" | relURL }}#gallery">Art &amp; photography ↗</a></div>
+  <div><h2 id="beyond-heading">Beyond research</h2><p>I enjoy architecture and art, social theory, classical music, traveling, and spending time with my cat, Qiu-qiu.</p></div>
   <img src="{{ "images/photos/cat.jpg" | relURL }}" width="100" height="100" alt="Qiu-qiu, Anthony's cat" loading="lazy">
 </section>
 {{ end }}
