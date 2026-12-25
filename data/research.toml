@@ -75,11 +75,3 @@ image = "/images/ollivier-ricci_curvature_research_cover_image.png"
 alt = "Illustration of graph curvature research"
 url = "/pdfs/Note_on_Curvature_of_Cayley_Graphs.pdf"
 links = [{ label = "Notes", url = "/pdfs/Note_on_Curvature_of_Cayley_Graphs.pdf" }, { label = "Slides", url = "/pdfs/presentation_on_Ollivier_Ricci_Curvature.pdf" }]
-
-[[projects]]
-title = "Image Classification Using Wasserstein Distance"
-venue = "COURSE PROJECT · 2023"
-image = "/images/image_classification.png"
-alt = "MNIST handwritten digits used for image classification"
-url = "/pdfs/543_Image_Classification_Using_W_dist.pdf"
-links = [{ label = "Report", url = "/pdfs/543_Image_Classification_Using_W_dist.pdf" }]

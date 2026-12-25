@@ -80,22 +80,7 @@ $$
 
 <!---------------------------- seperation line ---------------------------->
 
-{{< imageRight src="/images/image_classification.png" alt="MNIST digit examples." caption="MNIST digit examples." width="35%" >}}
-### 3. Image Classification Using Wasserstein Distance from Monge-Kantorovich Solvers
-
-**Final project in Prof. Yixin Chen's CSE543 Nonlinear Optimization, with Jingyuan Zhu, Mingzhen Li, Ruiqi Wang, Fall 2023.**
-
-A review of the [paper](https://arxiv.org/abs/1612.00181) on gradient descent and finite element method for solving the Monge-Kantorovich problem with quadratic cost
-$$
-\inf_{T\in \Gamma(\mu,\nu)}\left(\int_X \frac{1}{2}\left|x-T(x)\right|^2 d\mu\right)^{1 / 2}
-$$
-with application in image classification.
-
-[Paper Link](/pdfs/543_Image_Classification_Using_W_dist.pdf); image from the [database](https://yann.lecun.com/exdb/mnist/).
-
-<br>
-
-### 4. MIT Summer Geometry Initiative (SGI)
+### 3. MIT Summer Geometry Initiative (SGI)
 
 **Jul 2024 - Aug 2024**
 
