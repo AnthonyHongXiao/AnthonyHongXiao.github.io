@@ -1,0 +1,7 @@
+<article class="research-card">
+  <a class="card-image-link" href="{{ .url | relURL }}" aria-label="Read {{ .title }}"><img src="{{ .image | relURL }}" alt="{{ .alt }}" loading="lazy" width="480" height="320"></a>
+  <p class="card-venue">{{ .venue }}</p>
+  <h3><a href="{{ .url | relURL }}">{{ .title }}</a></h3>
+  {{ with .authors }}<p class="card-authors">{{ . }}</p>{{ end }}
+  <div class="card-links">{{ range .links }}<a href="{{ .url | relURL }}">{{ .label }} ↗</a>{{ end }}</div>
+</article>

@@ -1,0 +1,118 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.68in,top=0.62in,bottom=0.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,enumitem,tabularx,fancyhdr,xcolor}
+\usepackage{hyperref}
+\definecolor{linkblue}{HTML}{254E70}
+\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,
+  pdftitle={Xiao Anthony Hong Curriculum Vitae},pdfauthor={Xiao Anthony Hong}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.3em,itemsep=4pt,topsep=2pt,parsep=0pt}
+\newcommand{\cvsection}[1]{\par\addvspace{7pt}{\large\bfseries #1}\par\nobreak\vspace{3pt}}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\me}[1]{\textbf{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize Xiao (Anthony) Hong}
+\fancyfoot[R]{\footnotesize\thepage}
+\setlength{\footskip}{22pt}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries Xiao (Anthony) Hong}\par
+Department of Mathematics, Rice University \hfill Houston, Texas\par
+\href{mailto:ah282@rice.edu}{ah282@rice.edu}\enspace\textbar\enspace
+\href{https://anthonyhongxiao.github.io/}{anthonyhongxiao.github.io}\enspace\textbar\enspace
++1 (314) 857-4211
+
+\cvsection{Research Interests}
+Mathematical foundations of machine learning; stochastic optimization and feature dynamics; optimal transport; efficient generative modeling and inverse problems.
+
+\cvsection{Education}
+\entry{Rice University}{Aug 2025--Present}
+Ph.D. in Mathematics, in progress; advisor: Maarten V. de Hoop. GPA: 4.00/4.00.\par
+Selected coursework: Partial Differential Equations, Deep Learning, Characteristic Classes, Quantum Ergodicity.
+
+\vspace{4pt}
+\entry{Washington University in St. Louis}{Aug 2021--May 2025}
+B.S. in Economics \& Computer Science; second major in Mathematics. GPA: 3.99/4.00.\par
+Selected coursework: Differential Geometry, High-dimensional Probability, Nonlinear Optimization, Functional Analysis, Theory of Polytopes.
+
+\cvsection{Selected Honors}
+\textbf{\href{https://kenkennedy.rice.edu/sponsored-fellowships}{Ken Kennedy Institute Sponsored Graduate Fellowship}}, Rice University, 2026--2027. Sponsored by the Energy HPC \& AI Conference.\par
+Brian Blank Award in Mathematics; Freiwald Scholar; Dean's List, Washington University in St. Louis (Fall 2021, Spring 2022, Fall 2023, Spring 2024).\par
+Invited to Tau Beta Pi Engineering Honor Society (top 8\% of the McKelvey School of Engineering).
+
+\cvsection{Publications}
+\begin{enumerate}
+  \item Yazheng Chen, \me{Anthony X. Hong}, Yuyang Cao, Tianrun Zhao, Yue Wang, Xinmu Wang, Xiang Gao, Yuanpeng Liu, Yulong Pu, Haoxiang An, Yuhui Wang, Wei Chen, Zhiyu Zeng, Ben Gu, and David Gu.
+  \href{https://openreview.net/forum?id=svzf40s02V}{\textit{Stochastic Gradient Descent for Semi-Discrete Optimal Transport}}.
+  International Conference on Learning Representations (ICLR), 2027. Accepted.
+  \item Yue Wang, Xiang Gao, \me{Anthony X. Hong}, Yulong Pu, Yuanpeng Liu, Yazheng Chen, Chih-Hsien Chou, Ning Lu, and David Gu.
+  \href{https://openreview.net/forum?id=0YMg3VT7hc}{\textit{Topology Before Geometry: Object-Wise Meshing from Gaussian Splatting}}.
+  Workshop on Physical World AI (PhysWorldAI), NeurIPS 2026. Poster.
+  \item \me{Xiao Hong}. \textit{The 2-Sheeted, 3-Sheeted, and Universal Coverings of Corresponding 2-Oriented Graph of Rank-2 Free Group}. MathStat Conference: Focusing on Mathematics and Statistics (FMS 2024), Dean \& Francis, 2024. \href{https://doi.org/10.61173/0recy351}{doi:10.61173/0recy351}.
+  \item \me{Xiao Hong}. \textit{Study of Intergenerational Mobility and Urbanization Based on OLS Method and Ordered Probit Model}. International Conference on Management Science Informatization and Economic Innovation and Development (MSIEID), IEEE, 2020. \href{https://doi.org/10.1109/MSIEID52046.2020.00092}{doi:10.1109/MSIEID52046.2020.00092}.
+\end{enumerate}
+
+\cvsection{Current Research}
+\entry{Rice University}{Feb 2026--Present}
+Research with Prof. Maarten V. de Hoop\par
+\begin{itemize}
+  \item Study how stochastic gradient descent shapes learned features in neural differential equations, focusing on the effects of initialization, batch size, and gradient noise.
+  \item Compare stochastic training dynamics with continuous-time models and investigate efficient generative models for imaging and inverse problems.
+\end{itemize}
+
+\newpage
+\cvsection{Selected Earlier Research}
+\entry{California Institute of Technology}{Nov 2024--Mar 2025}
+Group project with Prof. Thomas Hutchcroft, remote\par
+Investigated critical behavior in Euclidean and hierarchical models with long-range interactions. Developed simulations of long-range loop-erased random walks to estimate scaling exponents and test universality.\par
+\vspace{4pt}
+
+\entry{Imperial College London}{Aug--Sep 2024}
+Group project with Prof. Jeroen Lamb, remote\par
+Studied multifractal spectra of self-similar measures and led a report on visualizing and interpreting multifractal spectra in financial time series.\par
+\vspace{4pt}
+
+\entry{Summer Geometry Initiative, Massachusetts Institute of Technology}{Jul--Aug 2024}
+Research participant, remote\par
+Signed-distance reconstruction with Oded Stein and Silvia Sell\'an; neural surface fitting with Amir Vaxman; winding numbers and intrinsic mesh processing with Edward Chien; shape distances with Nickolas Sharp.\par
+\vspace{4pt}
+
+\entry{Washington University in St. Louis}{Feb 2024--Mar 2025}
+Undergraduate thesis with Prof. Xiang Tang\par
+\textit{Symplectic and toric geometry}\par
+Studied symplectic reduction, moment-map convexity, and Delzant's classification of symplectic toric manifolds.\par
+\vspace{4pt}
+
+\entry{Freiwald Scholars Program, Washington University in St. Louis}{2023}
+Independent study with Prof. Renato Feres\par
+\textit{Optimal transport and curvature of Cayley graphs}\par
+Developed symmetry-based algorithms for Ollivier--Ricci curvature of Cayley graphs; studied Wasserstein distances of point measures evolving along geodesics.
+
+\cvsection{Selected Course Projects}
+\entry{Generalization Bounds via Rademacher Complexity for Barron Space}{Mar 2026}
+Reviewed how Rademacher complexity bounds control the gap between empirical and population error.\par
+\vspace{4pt}
+\entry{Beyond Geography: Redefining City Boundaries}{Nov 2024}
+Developed a fractal metric with teammates to compare network models of city boundaries using spatial and social interaction data.
+
+\cvsection{Teaching and Research Communication}
+\entry{Department of Mathematics, Washington University in St. Louis}{2022--2024}
+Teaching assistant, Differential Topology (Spring 2024): weekly office hours and grading.\par
+Grader: Introduction to Analysis (Fall 2022), Topology I (Fall 2023), and Measure Theory and Functional Analysis I (Fall 2024).
+
+\vspace{4pt}
+Selected presentations: Midstates Consortium for Math and Science, University of Chicago (Nov 2023); WashU Undergraduate Research Symposium (Spring 2024); undergraduate thesis presentation (2025).
+
+\cvsection{Technical Skills}
+\textbf{Research computing:} Python, PyTorch, NumPy, Matplotlib, Git, Linux, distributed GPU training, numerical experiments, and reproducible evaluation.\par
+\textbf{Additional tools:} C++, CMake, MATLAB, R, Java, \LaTeX.\par
+\textbf{Languages:} Chinese (native), English (fluent).
+\end{document}

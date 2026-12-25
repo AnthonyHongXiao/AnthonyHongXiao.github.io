@@ -1,3 +1,38 @@
+{{ define "title" }}Xiao (Anthony) Hong · Rice University{{ end }}
 {{ define "main" }}
-{{ .Content }}
+<section class="profile" aria-labelledby="profile-name">
+  <div class="profile-copy">
+    <p class="eyebrow">MATHEMATICS × MACHINE LEARNING</p>
+    <h1 id="profile-name">Xiao (Anthony) Hong <span class="chinese-name" lang="zh">洪筱</span></h1>
+    <p class="affiliation">PhD student in Mathematics · Rice University</p>
+    <p>I study the mathematics of learning, with interests in <strong>optimal transport, stochastic optimization, and geometry</strong>. I am advised by <a href="https://maartendehoop.rice.edu/">Maarten de Hoop</a> at Rice University.</p>
+    <p>Previously, I studied Economics &amp; Computer Science and Mathematics at <a href="https://wustl.edu/">Washington University in St. Louis</a>, where I wrote my undergraduate thesis on symplectic and toric geometry with <a href="https://www.math.wustl.edu/~xtang/">Xiang Tang</a>.</p>
+    <div class="contact-links" aria-label="Contact and profiles">
+      <a href="mailto:ah282@rice.edu">Email ↗</a>
+      <a href="{{ "pdfs/Resume_AnthonyHong.pdf" | relURL }}">CV ↗</a>
+      <a href="https://github.com/AnthonyHongXiao">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/xiao-hong-anthony/">LinkedIn ↗</a>
+      <a href="https://x.com/AnthonyHongXiao">X ↗</a>
+    </div>
+  </div>
+  <img class="portrait" src="{{ "images/photos/Anthony2.jpg" | relURL }}" alt="Portrait of Anthony Hong" width="200" height="250" fetchpriority="high">
+</section>
+<section class="news-section" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <div class="news-item"><span class="news-date">Dec 2026</span><p><a href="https://openreview.net/forum?id=svzf40s02V">Stochastic Gradient Descent for Semi-Discrete Optimal Transport</a> accepted to <strong>ICLR 2027</strong>.</p></div>
+  <div class="news-item"><span class="news-date">Dec 2026</span><p><a href="https://openreview.net/forum?id=0YMg3VT7hc">Topology Before Geometry</a> at the <strong>NeurIPS 2026 PhysWorldAI Workshop</strong> (poster).</p></div>
+  <div class="news-item"><span class="news-date">2026–27</span><p>Awarded a <a href="https://kenkennedy.rice.edu/sponsored-fellowships">Ken Kennedy Institute Sponsored Graduate Fellowship</a>, supported by the Energy HPC &amp; AI Conference.</p></div>
+</section>
+<section id="publications" aria-labelledby="publications-heading">
+  <div class="section-heading"><h2 id="publications-heading">Publications</h2><span class="section-note">Click an image or title to read.</span></div>
+  <div class="research-grid">{{ range .Site.Data.research.publications }}{{ partial "research-card.html" . }}{{ end }}</div>
+</section>
+<section aria-labelledby="projects-heading">
+  <div class="section-heading"><h2 id="projects-heading">Selected projects</h2><a class="section-note" href="{{ "research-archive/" | relURL }}">Details &amp; earlier work ↗</a></div>
+  <div class="research-grid">{{ range .Site.Data.research.projects }}{{ partial "research-card.html" . }}{{ end }}</div>
+</section>
+<section class="beyond-research" aria-labelledby="beyond-heading">
+  <div><h2 id="beyond-heading">Beyond research</h2><p>I enjoy architecture and art, social theory, classical music, traveling, and spending time with my cat, Qiu-qiu.</p><a href="{{ "research-archive/" | relURL }}#gallery">Art &amp; photography ↗</a></div>
+  <img src="{{ "images/photos/cat.jpg" | relURL }}" width="100" height="100" alt="Qiu-qiu, Anthony's cat" loading="lazy">
+</section>
 {{ end }}

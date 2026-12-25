@@ -1,0 +1,85 @@
+# Add verified accepted papers here, newest first. Do not infer a venue from a submission.
+
+[[publications]]
+title = "Stochastic Gradient Descent for Semi-Discrete Optimal Transport"
+venue = "ICLR · 2027 · ACCEPTED"
+authors = "Yazheng Chen, Anthony X. Hong, et al."
+image = "/images/papers/sdot-geometry.png"
+alt = "Figure 1 from the paper: dual envelope, initial and optimal Laguerre cells, and energy contours"
+url = "https://openreview.net/forum?id=svzf40s02V"
+links = [{ label = "Paper", url = "https://openreview.net/pdf?id=svzf40s02V" }, { label = "OpenReview", url = "https://openreview.net/forum?id=svzf40s02V" }]
+
+[[publications]]
+title = "Topology Before Geometry: Object-Wise Meshing from Gaussian Splatting"
+venue = "NeurIPS 2026 · PhysWorldAI Workshop · Poster"
+authors = "Yue Wang, Xiang Gao, Anthony X. Hong, et al."
+image = "/images/papers/topology-before-geometry.png"
+alt = "Figure 1 from the paper: six touching ShapeNet objects, joint voxelization, and separate closed templates"
+url = "https://openreview.net/forum?id=0YMg3VT7hc"
+links = [{ label = "Paper", url = "https://openreview.net/pdf?id=0YMg3VT7hc" }, { label = "OpenReview", url = "https://openreview.net/forum?id=0YMg3VT7hc" }]
+
+[[publications]]
+title = "The 2-Sheeted, 3-Sheeted, and Universal Coverings of Corresponding 2-Oriented Graph of Rank-2 Free Group"
+venue = "FMS · 2024"
+authors = "Xiao Hong"
+image = "/images/Enumeration_of_3-sheeted_covering_of_wedge_of_two_circles.jpg"
+alt = "Enumeration of three-sheeted graph coverings"
+url = "https://doi.org/10.61173/0recy351"
+links = [{ label = "Paper", url = "https://doi.org/10.61173/0recy351" }]
+
+[[publications]]
+title = "Study of Intergenerational Mobility and Urbanization Based on OLS Method and Ordered Probit Model"
+venue = "IEEE MSIEID · 2020"
+authors = "Xiao Hong"
+image = "/images/Great_Gatsby_Curve.png"
+alt = "Great Gatsby curve from the intergenerational mobility study"
+url = "https://doi.org/10.1109/MSIEID52046.2020.00092"
+links = [{ label = "Paper", url = "https://doi.org/10.1109/MSIEID52046.2020.00092" }]
+
+[[projects]]
+title = "Symplectic Geometry: Reduction, Convexity, and Unimodularity"
+venue = "UNDERGRADUATE THESIS · 2025"
+image = "/images/heightFunction.png"
+alt = "Height function as a moment map on a surface"
+url = "/pdfs/SymplGeoRCU.pdf"
+links = [{ label = "Thesis", url = "/pdfs/SymplGeoRCU.pdf" }, { label = "Slides", url = "/pdfs/thesis_presentation.pdf" }]
+
+[[projects]]
+title = "Surface Reconstruction from Signed Distance Data"
+venue = "MIT SGI · 2024"
+image = "/images/SGI/SDF.png"
+alt = "Signed distance function surface reconstruction"
+url = "https://summergeometry.org/sgi2024/a-study-on-surface-reconstruction-from-signed-distance-data-part-1/"
+links = [{ label = "Part I", url = "https://summergeometry.org/sgi2024/a-study-on-surface-reconstruction-from-signed-distance-data-part-1/" }, { label = "Part II", url = "https://summergeometry.org/sgi2024/a-study-on-surface-reconstruction-from-signed-distance-data-part-2-error-methods/" }]
+
+[[projects]]
+title = "Fitting Surfaces with Noise Regularization"
+venue = "MIT SGI · 2024"
+image = "/images/SGI/Nefertiti.png"
+alt = "Reconstructed Nefertiti surface"
+url = "https://summergeometry.org/sgi2024/fitting-surfaces-with-noise-regularization/"
+links = [{ label = "Project", url = "https://summergeometry.org/sgi2024/fitting-surfaces-with-noise-regularization/" }]
+
+[[projects]]
+title = "Bridging Curvatures: From Riemann to Gauss"
+venue = "MIT SGI · 2024"
+image = "/images/SGI/flat_torus.png"
+alt = "Flat torus illustration used in the curvature project"
+url = "https://summergeometry.org/sgi2024/bridging-curvatures-from-riemann-to-gauss/"
+links = [{ label = "Project", url = "https://summergeometry.org/sgi2024/bridging-curvatures-from-riemann-to-gauss/" }]
+
+[[projects]]
+title = "Curvature of Cayley Graphs"
+venue = "FREIWALD SCHOLAR · 2023"
+image = "/images/ollivier-ricci_curvature_research_cover_image.png"
+alt = "Illustration of graph curvature research"
+url = "/pdfs/Note_on_Curvature_of_Cayley_Graphs.pdf"
+links = [{ label = "Notes", url = "/pdfs/Note_on_Curvature_of_Cayley_Graphs.pdf" }, { label = "Slides", url = "/pdfs/presentation_on_Ollivier_Ricci_Curvature.pdf" }]
+
+[[projects]]
+title = "Image Classification Using Wasserstein Distance"
+venue = "COURSE PROJECT · 2023"
+image = "/images/image_classification.png"
+alt = "MNIST handwritten digits used for image classification"
+url = "/pdfs/543_Image_Classification_Using_W_dist.pdf"
+links = [{ label = "Report", url = "/pdfs/543_Image_Classification_Using_W_dist.pdf" }]
