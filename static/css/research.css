@@ -47,7 +47,7 @@ h2 { font-size: 21px; font-weight: 600; letter-spacing: -.025em; margin: 0 0 20p
 .beyond-research h2 { font-size: 18px; margin-bottom: 10px; }
 .beyond-research p { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
 .beyond-research a { font-size: 13px; }
-.beyond-research img { width: 84px; height: 84px; object-fit: cover; border-radius: 50%; }
+.beyond-research img { width: 84px; height: 84px; object-fit: cover; object-position: left center; border-radius: 50%; }
 footer { border-top: 1px solid var(--line); padding: 22px 0 32px; color: var(--muted); text-align: left; font-size: 11px; }
 @media (max-width: 800px) { .research-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .profile { gap: 28px; grid-template-columns: minmax(0,1fr) 140px; } .portrait { width: 140px; height: 175px; } nav { gap: 14px; } }
 @media (max-width: 540px) { body { padding: 0 22px; } body > header { display: block; padding: 22px 0; } nav { margin-top: 12px; gap: 16px; } .profile { display: flex; flex-direction: column-reverse; gap: 22px; margin-top: 30px; } .portrait { width: 100px; height: 125px; margin: 0; } h1 { font-size: 30px; } .chinese-name { margin-left: 5px; } main > section { margin: 34px 0; } .contact-links { gap: 17px; } .research-grid { gap: 28px 18px; } .section-heading { align-items: flex-start; flex-direction: column; gap: 6px; } .news-item { grid-template-columns: 60px 1fr; gap: 8px; } .beyond-research { gap: 18px; } }
